@@ -1,3 +1,4 @@
+
 name: 02 - CI/CD Deploy EC2
 
 on:
@@ -183,6 +184,7 @@ jobs:
                 exit 0
               fi
             done
+
 
             echo "Health check falló -> rollback a ${PREV:-ninguna}"
             if [ -n "$PREV" ] && [ "$PREV" != "$REL" ]; then
