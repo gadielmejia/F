@@ -119,7 +119,6 @@ jobs:
 
   deploy:
     name: Deploy
-    echo: "HOLAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
     needs: integration-tests
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
